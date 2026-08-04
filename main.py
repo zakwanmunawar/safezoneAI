@@ -1,3 +1,10 @@
+"""
+Real-Time Worker Safety & Hazard Detection System - Backend API
+Author: Zakwan Munawar
+Description: FastAPI WebSocket server managing real-time video frame ingestion, 
+             YOLOv8 inference execution, and telemetry streaming to the React dashboard.
+"""
+
 import cv2
 import numpy as np
 import base64
