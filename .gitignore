@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+safety_incidents.db
+incidents/*.jpg
+best.engine
+yolo26n-pose.pt
+frontend/node_modules/
